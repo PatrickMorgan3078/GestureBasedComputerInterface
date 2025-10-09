@@ -93,9 +93,6 @@ This project provides a suite of applications leveraging hand gesture recognitio
 └── README.md              # This file
 ```
 
-📸 **Screenshots**
-
-(Space for screenshots of the GUI, virtual mouse in action, and PowerPoint control)
 
 🤝 **Contributing**
 
@@ -107,9 +104,6 @@ Contributions are welcome! Please follow these steps:
 4.  Push your changes to your fork.
 5.  Submit a pull request.
 
-📝 **License**
-
-This project is licensed under the [MIT License](LICENSE) - see the `LICENSE` file for details.
 
 
 .
